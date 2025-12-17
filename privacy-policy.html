@@ -96,60 +96,61 @@
 
         <h3>Information You Provide</h3>
         <ul>
-            <li><strong>Voice Recordings</strong>: Audio recordings you create are stored locally on your device.
-                We do not have access to your recordings or upload them to our servers.</li>
-            <li><strong>Notes and Titles</strong>: Any text notes or titles you add to your voice memos are stored
-                locally on your device.</li>
+            <li><strong>Voice Input</strong>: When you use voice recognition, your voice is processed in real-time by Apple's
+                Speech Framework and converted to text. Audio is <strong>not stored</strong> on your device or uploaded to our servers.</li>
+            <li><strong>Notes and Titles</strong>: Text content, including titles and note bodies created through voice input,
+                is stored locally on your device.</li>
         </ul>
 
         <h3>Automatically Collected Information</h3>
         <ul>
-            <li><strong>Audio Data</strong>: The app uses on-device audio recording (iOS AVFoundation framework) to capture
-                your voice memos. This data is stored solely on your device.</li>
-            <li><strong>Advertising Identifier</strong>: When you use the app with ads enabled, Google AdMob may collect
-                your advertising identifier and device information to serve personalized ads.</li>
-            <li><strong>Device Information</strong>: AdMob may collect technical information about your device,
-                including device model, operating system version, and app usage data.</li>
+            <li><strong>Speech Recognition Data</strong>: The app uses Apple's Speech Framework for voice-to-text conversion.
+                During this process, audio data is sent to Apple's servers for processing according to
+                <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+            <li><strong>No Other Data Collection</strong>: We do not collect, transmit, or share any personal information,
+                device information, or usage data beyond what is required for speech recognition.</li>
         </ul>
 
         <h2>How We Use Your Information</h2>
         <ul>
-            <li><strong>Voice Recording</strong>: Audio data is processed and stored entirely on your device (iOS).
-                This data is <strong>never</strong> sent to our servers or any third-party servers.</li>
-            <li><strong>Local Storage</strong>: All voice memos and notes are stored locally on your device.
-                Your recordings are never uploaded to any server.</li>
-            <li><strong>Advertising</strong>: We use Google AdMob to display ads. AdMob uses your advertising identifier
-                to show relevant ads. You can opt out of personalized advertising in your device settings or via the
-                app's privacy settings.</li>
+            <li><strong>Voice Recognition</strong>: Audio input is processed in real-time by Apple's Speech Framework
+                to convert speech to text. Audio is <strong>not stored</strong> and is discarded immediately after conversion.</li>
+            <li><strong>Local Storage</strong>: All text notes (titles and content) are stored locally on your device
+                using UserDefaults. Your notes are <strong>never uploaded</strong> to any server.</li>
+            <li><strong>No Third-Party Sharing</strong>: We do not share your data with any third parties
+                except for Apple's Speech Framework, which is required for voice recognition functionality.</li>
         </ul>
 
         <h2>Data Sharing</h2>
         <ul>
-            <li><strong>We do not share your personal data</strong> (voice recordings, notes) with any third parties.</li>
-            <li><strong>Google AdMob</strong>: As our advertising partner, AdMob may collect and process data according
-                to <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</li>
+            <li><strong>We do not share your personal data</strong> (text notes) with any third parties or our own servers.</li>
+            <li><strong>Apple Speech Framework</strong>: Voice input is processed by Apple's servers for speech recognition.
+                Please refer to <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> for details on
+                how Apple handles this data.</li>
         </ul>
 
         <h2>Your Data Rights</h2>
         <ul>
-            <li><strong>Access</strong>: All your data is stored on your device.</li>
-            <li><strong>Deletion</strong>: You can delete individual recordings within the app or delete the app to remove
-                all app-related data.</li>
-            <li><strong>Opt-Out of Personalized Ads</strong>: You can manage your ad preferences in the app's Settings
-                menu or via iOS Settings > Privacy > Tracking.</li>
+            <li><strong>Access</strong>: All your note data is stored locally on your device and accessible only to you.</li>
+            <li><strong>Deletion</strong>: You can delete individual notes within the app or delete the app to remove
+                all app-related data from your device.</li>
+            <li><strong>Control</strong>: You have full control over your data. Notes are stored only on your device
+                and are never synchronized or uploaded to any server.</li>
         </ul>
 
         <h2>Data Security</h2>
         <ul>
-            <li>All audio recording and storage is performed locally on your device using iOS's secure frameworks.</li>
-            <li>We do not transmit your voice recordings or notes over the internet.</li>
+            <li>All note storage is performed locally on your device using iOS's secure UserDefaults framework.</li>
+            <li>We do not transmit your notes or personal data over the internet to our servers.</li>
+            <li>Voice input is processed by Apple's Speech Framework, which uses secure connections to Apple's servers.</li>
         </ul>
 
         <h2>Third-Party Services</h2>
         <p>We use the following third-party service:</p>
         <ul>
-            <li><strong>Google AdMob</strong>: For displaying advertisements. <a
-                    href="https://support.google.com/admob/answer/6128543">AdMob Privacy Policy</a></li>
+            <li><strong>Apple Speech Framework</strong>: For voice-to-text conversion. During voice input, audio data is
+                sent to Apple's servers for processing. Please refer to
+                <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a> for more information.</li>
         </ul>
 
         <h2>Children's Privacy</h2>
