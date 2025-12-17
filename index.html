@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoiceNotePro - 音声メモアプリ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="app-title">VoiceNotePro</h1>
+                <p class="tagline">音声で記録、テキストで確認。</p>
+                <p class="description">
+                    声で簡単にメモを記録。<br>
+                    いつでもどこでも、思いついたアイデアを逃しません。
+                </p>
+                <!-- App Store Link (Placeholder if not yet live, or use generic link) -->
+                <!-- <a href="#" class="app-store-btn">App Storeでダウンロード</a> -->
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="features">
+            <h2 class="section-title">主な機能</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">🎙️</span>
+                    <h3>簡単録音</h3>
+                    <p>
+                        ワンタップで録音開始。<br>
+                        思いついたアイデアを、すぐに音声でメモできます。
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🔊</span>
+                    <h3>音声再生</h3>
+                    <p>
+                        録音した音声をいつでも再生。<br>
+                        大切な情報を聞き逃しません。
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">📝</span>
+                    <h3>メモ管理</h3>
+                    <p>
+                        録音したメモを一覧で管理。<br>
+                        タイトルやメモを追加して、整理も簡単です。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="support-content">
+            <h2 class="section-title">サポート</h2>
+            <div class="faq">
+                <h3>よくある質問</h3>
+                <div class="faq-item">
+                    <h4>Q. Pro版にはどのような機能がありますか？</h4>
+                    <p>
+                        Pro版では、録音時間の制限が解除され、より長いメモを録音できます。<br>
+                        設定画面からアップグレードをご検討ください。
+                    </p>
+                </div>
+                <div class="faq-item">
+                    <h4>Q. 音声が保存できません</h4>
+                    <p>
+                        マイクへのアクセス許可が必要です。<br>
+                        端末の設定から、VoiceNoteProのマイク使用を許可してください。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact">
+            <div class="contact-content">
+                <h2 class="section-title">お問い合わせ</h2>
+                <p class="contact-text">
+                    ご質問や不具合の報告は、以下のメールアドレスまでご連絡ください。
+                </p>
+                <a href="mailto:tkpsy.dev@gmail.com" class="email-button">
+                    <span class="email-icon">✉️</span>
+                    メールを送る
+                </a>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="https://tkpsy.github.io/VoiceNotePro-support/">ホーム</a>
+                <a href="privacy-policy.html">プライバシーポリシー</a>
+            </div>
+            <p>&copy; 2025 VoiceNotePro. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll animation script
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.feature-card, .faq-item, .contact-content').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+
+</body>
+
+</html>
